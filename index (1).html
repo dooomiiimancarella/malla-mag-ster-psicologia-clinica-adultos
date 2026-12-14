@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malla curricular Magíster en Psicología Clínica de Adultos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0b1f42;--deep:#023658;--sky:#2bb5ff;--soft:#f3f4ff;--bg:light-dark(#f3f4ff,#081833);--card:light-dark(#ffffff,#0f2950);--ink:light-dark(#0b1f42,#eef1ff);--mute:light-dark(#5a6789,#a9b6d6);--line:light-dark(#dfe3f5,#1d3a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2{line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:40px 0 56px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;background:var(--deep);opacity:.7}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;background:var(--sky);color:#fff;font-weight:700;padding:6px 22px;border-radius:999px;font-size:15px}
+.hero h1{font-size:clamp(30px,5vw,50px);font-weight:700;margin:22px 0 10px;max-width:820px}
+.hero p{color:#c9d5f2;max-width:640px;margin:0}
+.notice{margin-top:30px;display:flex;gap:18px;align-items:center;background:#fff;color:var(--navy);border-radius:22px;padding:22px 26px;max-width:760px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.clock{flex:none;width:58px;height:58px;border-radius:50%;background:var(--deep);display:grid;place-items:center}
+.notice b{display:block;font-size:20px}
+.notice span{color:#4a5878;font-size:15px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--sky);margin-right:8px;animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.25}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Magíster</span>
+    <h1>Malla curricular · Magíster en Psicología Clínica de Adultos</h1>
+    <p>Estructura de asignaturas y carga horaria SCT por trimestre.</p>
+    <div class="notice" role="status">
+      <div class="clock"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <div><b><span class="dot"></span>Próximamente disponible</b><span>La malla curricular se encuentra en etapa final de validación. La información publicada es referencial y podría presentar ajustes antes de su versión oficial.</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:34px auto 10px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.fact small{display:block;color:var(--mute);font-size:13px}
+.fact strong{font-size:22px;color:var(--deep)}
+:root[data-theme=dark] .fact strong{color:var(--sky)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .fact strong{color:var(--sky)}}
+</style>
+<section class="wrap facts">
+  <div class="fact"><small>Duración</small><strong>6 trimestres</strong></div>
+  <div class="fact"><small>Asignaturas</small><strong>18</strong></div>
+  <div class="fact"><small>Créditos SCT</small><strong>60</strong></div>
+  <div class="fact"><small>Claustro docente</small><strong>17 académicos</strong></div>
+  <div class="fact"><small>Horas cronológicas</small><strong>1.620</strong></div>
+  <div class="fact"><small>Sesiones</small><strong>136,5</strong></div>
+</section>
+
+<style>
+.malla{margin:26px auto 60px}
+.malla h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}
+.malla>p{color:var(--mute);margin:0 0 18px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden;font-size:14px;min-width:1100px}
+th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:12px 10px;white-space:nowrap}
+td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap}td.c{font-weight:600;color:var(--deep);white-space:nowrap}td.d{color:var(--mute);font-size:13px;min-width:260px}
+:root[data-theme=dark] td.c{color:var(--sky)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) td.c{color:var(--sky)}}
+tr.tri td{background:light-dark(#e6ebfb,#13325e);color:var(--ink);font-weight:600}
+.pend{display:inline-block;background:light-dark(#eef1fd,#0b2346);border:1px dashed light-dark(#b8c3e8,#36578c);border-radius:999px;padding:2px 10px;font-size:12px;white-space:nowrap}
+tfoot td{font-weight:600;color:var(--ink);background:light-dark(#f7f8ff,#0c2244)}
+</style>
+<section class="wrap malla">
+  <h2>Estructura de la malla</h2>
+  <p>Carga horaria SCT por asignatura. HP = horas pedagógicas; las sesiones son de 3 horas.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Código</th><th>Asignatura / actividad formativa</th><th>Tipo de régimen</th><th>HP directas</th><th>HP mediadas</th><th>HP autónomas</th><th>Total HP</th><th>Horas cronol.</th><th>Créditos SCT</th><th>Sesiones</th><th>Docente(s)</th></tr></thead>
+      <tbody id="rows"></tbody>
+      <tfoot><tr><td colspan="3">Total general · 18 asignaturas</td><td>546</td><td>792</td><td>1.092</td><td>2.430</td><td>1.620,0</td><td>60,00</td><td>136,5</td><td>Claustro docente completo (17 académicos)</td></tr></tfoot>
+    </table>
+  </div>
+</section>
+
+<style>
+footer{background:var(--navy);color:#c9d5f2;text-align:center;padding:26px 20px;font-size:14px}
+</style>
+<footer>Esta página se actualizará cuando la malla curricular esté confirmada.</footer>
+
+<script>
+{
+const T='Teórica',P='Práctica supervisada';
+const t=[30,44,60,134,'89,3','3,3','7,5'],p=[36,44,72,152,'101,3','3,8','9,0'];
+const L='PhD. Ps. Lorena de Rosa',J='PhD. Mg. Ps. Johana Cabrera',JM='PhD. Mg. Ps. Jonathan Martínez Líbano',MJ='PhD. Mg. Ps. María José Lami',GR='PhD. Ps. Guadalupe Rosales',CG='Post-PhD. Mg. Ps. Cristóbal Guerra Vio',HP='Mg. Ps. Hugo Plaza',AA='PhD. Ps. Alejandro Anselmi',NM='Mg. Ps. Nicole Martínez Bizama',HG='Mg. Ps. Herbert Eduardo Grenett',OF='PhD. Mg. Ps. Oriana Figueroa';
+const pc='<span class="pend">Por confirmar</span>';
+const data=[
+['I',[
+['MPCA-101','Psicopatología y Diagnóstico Clínico del Adulto',T,t,[L,'Mg. Ps. Viviana Matus','Médico psiquiatra '+pc]],
+['MPCA-102','Evaluación Psicológica del Adulto',T,t,['Ps. Víctor Ojeda',J]],
+['MPCA-103','Formulación de Caso y Relación Terapéutica en TCC y Contextual',T,t,[JM,MJ]]]],
+['II',[
+['MPCA-201','Trastornos de Ansiedad y Pánico',T,t,[GR,J]],
+['MPCA-202','Trastorno Obsesivo-Compulsivo y Relacionados',T,t,[J,L]],
+['MPCA-203','Trauma y Trastornos Relacionados con el Estrés',T,t,[CG,JM]]]],
+['III',[
+['MPCA-301','Trastornos Depresivos: Evaluación, Intervención y Prevención de Recaídas',T,t,[L,HP,AA]],
+['MPCA-302','Trastorno Bipolar, Riesgo Suicida e Intervención en Crisis',T,t,[NM,HP]],
+['MPCA-303','Investigación Clínica y Práctica Basada en Evidencia',T,t,[AA,J]]]],
+['IV',[
+['MPCA-401','Trastorno Límite de la Personalidad y Desregulación Emocional',T,t,[NM,HG]],
+['MPCA-402','Otros Trastornos de la Personalidad',T,t,[L,NM]],
+['MPCA-403','Consumo Problemático de Sustancias y Conductas Adictivas',T,t,[OF,HG]]]],
+['V',[
+['MPCA-501','Trastornos de la Conducta Alimentaria',T,t,['Mg. Ps. Mónica Villalobos','Mg. Ps. Diego Flores']],
+['MPCA-502','Psicosis, Recuperación Funcional y Problemas Graves de Salud Mental',T,t,['Docente especialista '+pc]],
+['MPCA-503','Práctica Clínica Supervisada I',P,p,[pc]]]],
+['VI',[
+['MPCA-601','Dolor Crónico, Insomnio y Enfermedad Médica',T,t,[MJ,AA]],
+['MPCA-602','Práctica Clínica Supervisada II: Ética y Persona del Terapeuta',P,p,[pc]],
+['MPCA-603','Actividad Final de Grado: Caso Clínico','Actividad final de grado',[24,44,48,116,'77,3','2,9','6,0'],[JM,J,MJ,CG,AA,OF,L,GR]]]]];
+document.getElementById('rows').innerHTML=data.map(([tr,rs])=>`<tr class="tri"><td colspan="11">Trimestre ${tr}</td></tr>`+rs.map(([c,n,r,h,d])=>`<tr><td class="c">${c}</td><td>${n}</td><td>${r}</td>${h.map(x=>`<td class="n">${x}</td>`).join('')}<td class="d">${d.join(' / ')}</td></tr>`).join('')).join('');
+}
+</script>
+</body>
+</html>
